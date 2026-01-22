@@ -2,42 +2,27 @@ body {
     font-family: Arial, sans-serif;
     background-color: #f4f6f8;
     margin: 0;
-    padding: 0;
+    padding: 0px 100px;
 }
 
-header {
+h1 {
     background-color: #004d66;
     color: white;
     padding: 15px;
     text-align: center;
 }
 
-.controls {
-    padding: 15px;
-    background: white;
-}
-
-.controls input {
-    padding: 8px;
-    width: 250px;
-}
-
-.controls button {
-    padding: 8px 12px;
-    margin-left: 5px;
-    cursor: pointer;
-}
-
 .filters {
     margin-top: 10px;
+    margin-bottom: 20px;
 }
 
 .filters button {
     margin-right: 5px;
-}
-
-.registry {
-    padding: 15px;
+    padding: 8px 12px;
+    cursor: pointer;
+    background-color: #004d66;
+    color: white;
 }
 
 table {
@@ -48,9 +33,28 @@ table {
 
 th, td {
     padding: 10px;
-    border: 1px solid #ddd;
+    border: 1px solid black;
     text-align: center;
 }
+
+form label {
+    display: block;
+    margin-top: 10px;
+}
+
+form input {
+    padding: 8px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/*
+
+.normal { color: green; }
+.overweight { color: orange; }
+.obese { color: red; }
+
+.red-alert { color: red; }
 
 .status-normal {
     color: green;
@@ -65,36 +69,6 @@ th, td {
 .status-obese {
     color: red;
     font-weight: bold;
-}
-
-.hidden {
-    display: none;
-}
-
-.form-section {
-    background: white;
-    padding: 15px;
-    margin: 15px;
-}
-
-form label {
-    display: block;
-    margin-top: 10px;
-}
-
-form input {
-    padding: 8px;
-    width: 100%;
-    box-sizing: border-box;
-}
-
-button[type="submit"] {
-    margin-top: 15px;
-    padding: 10px;
-    background-color: #004d66;
-    color: white;
-    border: none;
-    cursor: pointer;
 }
 
 .bmi-display {
@@ -113,3 +87,5 @@ button[type="submit"] {
 .bmi-red {
     color: red;
 }
+
+*/
