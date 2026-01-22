@@ -28,6 +28,12 @@ public class Nidan {
     @Column(name="weight")
     private int weight;
 
+    @Column(name="bmi")
+    private float bmi;
+
+    @Column(name="bmiCategory")
+    private String bmiCategory;
+
     @Column(name="systolic")
     private int systolic;
 
