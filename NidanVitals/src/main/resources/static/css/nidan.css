@@ -1,0 +1,115 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #004d66;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.controls {
+    padding: 15px;
+    background: white;
+}
+
+.controls input {
+    padding: 8px;
+    width: 250px;
+}
+
+.controls button {
+    padding: 8px 12px;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+.filters {
+    margin-top: 10px;
+}
+
+.filters button {
+    margin-right: 5px;
+}
+
+.registry {
+    padding: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.status-normal {
+    color: green;
+    font-weight: bold;
+}
+
+.status-overweight {
+    color: orange;
+    font-weight: bold;
+}
+
+.status-obese {
+    color: red;
+    font-weight: bold;
+}
+
+.hidden {
+    display: none;
+}
+
+.form-section {
+    background: white;
+    padding: 15px;
+    margin: 15px;
+}
+
+form label {
+    display: block;
+    margin-top: 10px;
+}
+
+form input {
+    padding: 8px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+button[type="submit"] {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #004d66;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.bmi-display {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.bmi-green {
+    color: green;
+}
+
+.bmi-orange {
+    color: orange;
+}
+
+.bmi-red {
+    color: red;
+}
