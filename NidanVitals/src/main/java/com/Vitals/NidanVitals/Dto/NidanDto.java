@@ -12,6 +12,8 @@ public class NidanDto {
     private String pname;
     private int height;
     private int weight;
+    private float bmi;
+    private String bmiCategory;
     private int systolic;
     private int diastolic;
 }
