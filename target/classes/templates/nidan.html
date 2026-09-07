@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Nidan Vitals System Dashboard</title>
+        <link href="/css/nidan.css" rel="stylesheet">
+    </head>
+
+    <body>
+
+    <h1>Nidan Vitals System</h1>
+
+    <section class="form-1">
+        <form method="get" action="/result">
+
+            <label for="pid">Enter Patient ID</label>
+            <input type="text" id="pid" name="pid"><br>
+
+            <input type="submit" value="Search">
+        </form>
+    </section>
+
+    <!-- Filters -->
+
+    <div class="filters">
+            <button onclick="filterPatients('ALL')">All</button>
+            <button onclick="filterPatients('NORMAL')">Normal</button>
+            <button onclick="filterPatients('OVERWEIGHT')">Overweight</button>
+            <button onclick="filterPatients('OBESE')">Obese</button>
+    </div>
+
+        <section class="registry">
+        <table>
+            <thead>
+                <tr>
+                    <th>Patient ID</th>
+                    <th>Patient Name</th>
+                    <th>Blood Pressure</th>
+                    <th>BMI</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="patientTableBody">
+                
+                <tr>
+                    <td><span th:text="${pid}"></span></td>
+                    <td><span th:text="${pname}"></span></td>
+                    <td><span th:text="${systolic}"></span>/
+                        <span th:text="${diastolic}"></span></td>
+                    <td><span th:text="${bmi}"></span></td>
+                    <td><span th:text="${bmiCategory}"></span></td>
+                </tr>
+            </tbody>
+            
+        </table>
+
+    </section>
+    
+        <!-- New Vitals Form -->
+        <section class="form-2">
+
+        <h1>New Vitals</h1>
+
+        <form method="post" action="/api/patient">
+
+            <label for="pname">Patient Name</label>
+            <input type="text" id="pname" name="pname"><br>
+
+            <label for="height">Height (cm)</label>
+            <input type="number" id="height" name="height"><br>
+
+            <label for="weight">Weight (kg)</label>
+            <input type="number" id="weight" name="weight"><br>
+
+            <!-- BMI DISPLAY -->
+            <div class="bmi-display">
+                <strong>BMI:</strong>
+                <span id="bmiValue">--</span>
+                <span id="bmiCategory"></span>
+            </div>
+
+            <input type="hidden" id="bmi" name="bmi">
+            <input type="hidden" id="bmiCategoryInput" name="bmiCategory">
+
+            <p>Blood Pressure:</p>
+
+            <label for="systolic">Systolic (mm Hg)</label>
+            <input type="number" id="systolic" name="systolic"><br>
+
+            <label for="diastolic">Diastolic (mm Hg)</label>
+            <input type="number" id="diastolic" name="diastolic"><br>
+
+            <input type="submit" value="Add New Vitals">
+        </form>
+        </section>
+
+        <script src="/js/nidan.js"></script>
+    </body>
+</html>

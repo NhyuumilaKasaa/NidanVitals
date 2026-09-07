@@ -1,0 +1,91 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0px 100px;
+}
+
+h1 {
+    background-color: #004d66;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.filters {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.filters button {
+    margin-right: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+    background-color: #004d66;
+    color: white;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid black;
+    text-align: center;
+}
+
+form label {
+    display: block;
+    margin-top: 10px;
+}
+
+form input {
+    padding: 8px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/*
+
+.normal { color: green; }
+.overweight { color: orange; }
+.obese { color: red; }
+
+.red-alert { color: red; }
+
+.status-normal {
+    color: green;
+    font-weight: bold;
+}
+
+.status-overweight {
+    color: orange;
+    font-weight: bold;
+}
+
+.status-obese {
+    color: red;
+    font-weight: bold;
+}
+
+.bmi-display {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.bmi-green {
+    color: green;
+}
+
+.bmi-orange {
+    color: orange;
+}
+
+.bmi-red {
+    color: red;
+}
+
+*/
